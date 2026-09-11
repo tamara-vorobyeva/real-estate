@@ -9,7 +9,7 @@ The client, a real-estate agency was considering entering St. Petersburg's marke
 
 ## 🔗 Quick Links
 * ▶ **[View Interactive Dashboard in Yandex DataLens](https://datalens.ru/gvj9ho0yb4tc0)** (No registration required)
-* 🛠 **[View SQL Data Cleaning & Analysis Script](src/data-cleansing-analysis)** 
+* 🛠 **[View SQL Data Cleaning & Analysis Script](src/data-cleansing-analysis.sql)** 
 
 ---
 
