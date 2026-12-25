@@ -1,4 +1,6 @@
-# 📊 Analysis of the the seasonal trends in the real estate market of St. Petersburg and the Leningrad region for the purpose of Marketing Optimization
+# 📊 Analysis of the seasonal trends in the real estate market of St. Petersburg and the Leningrad region for the purpose of Marketing Optimization
+
+> **Training project** from Yandex Practicum, based on a fictional client brief.
 
 ## 📌 Business Case Overview
 The client, a real-estate agency was considering entering St. Petersburg's market and needed reliable data to assess its prospects and plan market launch activities. 
